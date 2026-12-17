@@ -3,7 +3,7 @@
 
 ## 🧠 Lumbar Spine MRI — Technical Validation
 
-This repository provides the source code and experimental results used for the technical validation of our published dataset, **[Medical Lumbar Spine Axial MRI Dataset for Anatomical Segmentation, Detection, and Stenosis Severity Classification](https://doi.org/10.1038/s41597-026-09105-y)**, published in **Scientific Data (Nature Portfolio), 2026**.
+This repository provides the source code and experimental results used for the technical validation of the **Medical Lumbar Spine 3D Axial MRI Dataset for Anatomical Segmentation, Localization, and Stenosis Severity Classification**.
 
 The implemented deep learning pipelines support reproducible experiments across three primary tasks:
 
@@ -12,16 +12,6 @@ The implemented deep learning pipelines support reproducible experiments across 
 - **Stenosis Severity Classification:** Classification of lumbar spinal stenosis severity.
 
 The repository includes implementation notebooks, quantitative evaluation results, and representative visualizations.
-
----
-
-## 📄 Associated Publication
-
-**Medical Lumbar Spine Axial MRI Dataset for Anatomical Segmentation, Detection, and Stenosis Severity Classification**
-
-- **Journal:** Scientific Data (Nature Portfolio)
-- **Published:** December 17, 2026
-- **DOI:** [10.1038/s41597-026-09105-y](https://doi.org/10.1038/s41597-026-09105-y)
 
 ---
 
@@ -85,11 +75,13 @@ These results provide a quantitative comparison of segmentation accuracy, bounda
 
 ---
 
+
+
 ## 📚 Citation
 
 If you use the source code provided in this repository or the associated dataset in your research, please cite the following primary publication.
 
-### Primary Publication — Axial MRI Dataset
+### Primary Publication
 
 ```bibtex
 @article{Kwon2026SciData,
@@ -103,17 +95,15 @@ If you use the source code provided in this repository or the associated dataset
 
 ### Related Publications
 
-For additional information and scientific background related to this research, please refer to the following publications.
-
 ```bibtex
 @article{Abdulmahmod2026SciData,
   author  = {Abdulmahmod, Osamah F. and Al-antari, Mugahed A. and Kwon, Hyunwook and Habib, Afnan and Han, Inbo and others},
   title   = {Medical Spine Sagittal MRI Dataset for Segmentation and Foraminal Stenosis Detection},
   journal = {Scientific Data},
   volume  = {13},
-  pages   = {809},
-  year    = {2026},
-  doi     = {10.1038/s41597-026-07138-x}
+  pages    = {809},
+  year     = {2026},
+  doi      = {10.1038/s41597-026-07138-x}
 }
 ```
 
