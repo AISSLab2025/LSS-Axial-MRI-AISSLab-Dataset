@@ -81,7 +81,7 @@ These results provide a quantitative comparison of segmentation accuracy, bounda
 
 If you use the source code provided in this repository or the associated dataset in your research, please cite the following primary publication.
 
-### Primary Publication
+
 
 ```bibtex
 @article{Kwon2026SciData,
@@ -93,7 +93,7 @@ If you use the source code provided in this repository or the associated dataset
 }
 ```
 
-### Related Publications
+
 
 ```bibtex
 @article{Abdulmahmod2026SciData,
